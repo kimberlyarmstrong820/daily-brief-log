@@ -6,8 +6,8 @@ Updated automatically each weekday morning.
 
 ## Latest
 
+- [2026-12-21](updates/2026-12-21.md)
 - [2026-12-18](updates/2026-12-18.md)
 - [2026-11-27](updates/2026-11-27.md)
 - [2026-11-25](updates/2026-11-25.md)
 - [2026-11-24](updates/2026-11-24.md)
-- [2026-11-23](updates/2026-11-23.md)
